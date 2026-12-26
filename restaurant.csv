@@ -1,0 +1,412 @@
+restaurant_id,name,city,cuisine,clicks,spend,ad_orders,ad_revenue
+RAHM001,Ahm Healthy Kitchen 1,Ahmedabad,Healthy,1589,15436.0,86,47274.0
+RAHM003,Ahm Healthy Kitchen 3,Ahmedabad,Healthy,1867,15276.0,165,107842.0
+RAHM004,Ahm Healthy Kitchen 4,Ahmedabad,Healthy,1114,11243.0,57,35696.0
+RAHM005,Ahm Biryani Kitchen 5,Ahmedabad,Biryani,1577,18001.0,108,79255.0
+RAHM007,Ahm North Indian Kitchen 7,Ahmedabad,North Indian,1881,13534.0,203,138327.0
+RAHM008,Ahm Desserts Kitchen 8,Ahmedabad,Desserts,911,7376.0,67,22957.0
+RAHM011,Ahm Healthy Kitchen 11,Ahmedabad,Healthy,687,5757.0,32,21602.0
+RAHM013,Ahm North Indian Kitchen 13,Ahmedabad,North Indian,1510,18920.0,90,59342.0
+RAHM016,Ahm South Indian Kitchen 16,Ahmedabad,South Indian,1544,13895.0,49,20326.0
+RAHM018,Ahm Biryani Kitchen 18,Ahmedabad,Biryani,1767,13169.0,141,97571.0
+RAHM019,Ahm North Indian Kitchen 19,Ahmedabad,North Indian,603,6545.0,17,8623.0
+RAHM024,Ahm Desserts Kitchen 24,Ahmedabad,Desserts,1683,15346.0,43,15535.0
+RAHM025,Ahm Street Food Kitchen 25,Ahmedabad,Street Food,882,10255.0,29,11867.0
+RAHM031,Ahm Street Food Kitchen 31,Ahmedabad,Street Food,1985,19650.0,243,89615.0
+RAHM032,Ahm North Indian Kitchen 32,Ahmedabad,North Indian,1319,14006.0,19,14514.0
+RAHM034,Ahm South Indian Kitchen 34,Ahmedabad,South Indian,1450,10789.0,36,15329.0
+RAHM035,Ahm Pizza Kitchen 35,Ahmedabad,Pizza,1611,11343.0,139,103347.0
+RAHM038,Ahm Healthy Kitchen 38,Ahmedabad,Healthy,1794,20938.0,72,47921.0
+RAHM040,Ahm South Indian Kitchen 40,Ahmedabad,South Indian,1591,14897.0,44,18240.0
+RAHM046,Ahm Desserts Kitchen 46,Ahmedabad,Desserts,1555,19881.0,56,26431.0
+RAHM050,Ahm Desserts Kitchen 50,Ahmedabad,Desserts,1553,14393.0,86,32394.0
+RAHM052,Ahm Chinese Kitchen 52,Ahmedabad,Chinese,1274,12387.0,29,16058.0
+RAHM053,Ahm South Indian Kitchen 53,Ahmedabad,South Indian,1860,19329.0,149,56128.0
+RAHM054,Ahm North Indian Kitchen 54,Ahmedabad,North Indian,1025,12065.0,109,55978.0
+RAHM057,Ahm Healthy Kitchen 57,Ahmedabad,Healthy,1534,10911.0,143,94028.0
+RAHM058,Ahm Healthy Kitchen 58,Ahmedabad,Healthy,1810,22373.0,94,57980.0
+RAHM064,Ahm Pizza Kitchen 64,Ahmedabad,Pizza,1929,13011.0,203,153844.0
+RAHM067,Ahm Biryani Kitchen 67,Ahmedabad,Biryani,1533,17165.0,98,66432.0
+RAHM069,Ahm North Indian Kitchen 69,Ahmedabad,North Indian,1737,11806.0,21,17287.0
+RAHM072,Ahm Healthy Kitchen 72,Ahmedabad,Healthy,1650,16749.0,69,53632.0
+RAHM076,Ahm Chinese Kitchen 76,Ahmedabad,Chinese,1711,18070.0,172,96427.0
+RAHM077,Ahm Street Food Kitchen 77,Ahmedabad,Street Food,1264,13665.0,51,13593.0
+RAHM078,Ahm Street Food Kitchen 78,Ahmedabad,Street Food,1335,17264.0,30,9542.0
+RAHM080,Ahm Pizza Kitchen 80,Ahmedabad,Pizza,1641,18688.0,68,53660.0
+RAHM081,Ahm Street Food Kitchen 81,Ahmedabad,Street Food,1745,16451.0,135,44977.0
+RAHM083,Ahm Biryani Kitchen 83,Ahmedabad,Biryani,1618,12731.0,72,49869.0
+RAHM084,Ahm Healthy Kitchen 84,Ahmedabad,Healthy,1859,17870.0,117,64773.0
+RAHM085,Ahm Street Food Kitchen 85,Ahmedabad,Street Food,1646,20039.0,41,13898.0
+RAHM093,Ahm Biryani Kitchen 93,Ahmedabad,Biryani,577,6155.0,37,24862.0
+RAHM094,Ahm Chinese Kitchen 94,Ahmedabad,Chinese,1424,16360.0,48,30198.0
+RAHM096,Ahm Chinese Kitchen 96,Ahmedabad,Chinese,1585,15829.0,41,20132.0
+RAHM097,Ahm Pizza Kitchen 97,Ahmedabad,Pizza,1572,19323.0,69,68092.0
+RAHM099,Ahm Desserts Kitchen 99,Ahmedabad,Desserts,1573,11221.0,171,53943.0
+RAHM103,Ahm Biryani Kitchen 103,Ahmedabad,Biryani,1469,9750.0,77,58488.0
+RAHM105,Ahm North Indian Kitchen 105,Ahmedabad,North Indian,1768,16928.0,39,23543.0
+RAHM106,Ahm Chinese Kitchen 106,Ahmedabad,Chinese,1807,14212.0,200,119540.0
+RAHM109,Ahm North Indian Kitchen 109,Ahmedabad,North Indian,1604,15994.0,112,84636.0
+RAHM114,Ahm Desserts Kitchen 114,Ahmedabad,Desserts,1593,10852.0,89,39685.0
+RAHM116,Ahm Desserts Kitchen 116,Ahmedabad,Desserts,1313,12858.0,90,36881.0
+RBEN001,Ben Pizza Kitchen 1,Bengaluru,Pizza,3081,21849.0,115,83948.0
+RBEN003,Ben North Indian Kitchen 3,Bengaluru,North Indian,2914,37275.0,116,62272.0
+RBEN005,Ben Street Food Kitchen 5,Bengaluru,Street Food,2802,29762.0,24,8201.0
+RBEN008,Ben Chinese Kitchen 8,Bengaluru,Chinese,2693,24313.0,20,9834.0
+RBEN012,Ben Chinese Kitchen 12,Bengaluru,Chinese,1425,10928.0,78,45871.0
+RBEN014,Ben North Indian Kitchen 14,Bengaluru,North Indian,3288,26144.0,272,183989.0
+RBEN015,Ben Healthy Kitchen 15,Bengaluru,Healthy,2780,32217.0,92,79662.0
+RBEN016,Ben Chinese Kitchen 16,Bengaluru,Chinese,3298,26658.0,219,121801.0
+RBEN023,Ben North Indian Kitchen 23,Bengaluru,North Indian,2821,21086.0,125,61170.0
+RBEN027,Ben Desserts Kitchen 27,Bengaluru,Desserts,2597,27469.0,64,20977.0
+RBEN028,Ben South Indian Kitchen 28,Bengaluru,South Indian,3009,33123.0,137,63078.0
+RBEN031,Ben Street Food Kitchen 31,Bengaluru,Street Food,2799,32953.0,136,45382.0
+RBEN037,Ben Healthy Kitchen 37,Bengaluru,Healthy,2957,33369.0,190,122021.0
+RBEN041,Ben South Indian Kitchen 41,Bengaluru,South Indian,1437,10084.0,67,29635.0
+RBEN044,Ben Desserts Kitchen 44,Bengaluru,Desserts,3307,32931.0,210,80665.0
+RBEN045,Ben Street Food Kitchen 45,Bengaluru,Street Food,2851,28925.0,147,35958.0
+RBEN052,Ben South Indian Kitchen 52,Bengaluru,South Indian,656,6508.0,28,11200.0
+RBEN053,Ben Biryani Kitchen 53,Bengaluru,Biryani,2803,26865.0,105,69834.0
+RBEN054,Ben Healthy Kitchen 54,Bengaluru,Healthy,2958,35040.0,105,81368.0
+RBEN056,Ben North Indian Kitchen 56,Bengaluru,North Indian,2820,19718.0,87,61022.0
+RBEN057,Ben North Indian Kitchen 57,Bengaluru,North Indian,2861,22502.0,45,25293.0
+RBEN064,Ben Biryani Kitchen 64,Bengaluru,Biryani,3194,28007.0,181,107100.0
+RBEN066,Ben Biryani Kitchen 66,Bengaluru,Biryani,3103,30386.0,190,135474.0
+RBEN067,Ben Pizza Kitchen 67,Bengaluru,Pizza,2962,32898.0,87,58155.0
+RBEN068,Ben South Indian Kitchen 68,Bengaluru,South Indian,3135,32394.0,271,132511.0
+RBEN073,Ben Chinese Kitchen 73,Bengaluru,Chinese,3236,35717.0,141,88536.0
+RBEN077,Ben Healthy Kitchen 77,Bengaluru,Healthy,1678,15449.0,114,64300.0
+RBEN082,Ben Desserts Kitchen 82,Bengaluru,Desserts,632,6896.0,24,12737.0
+RBEN083,Ben Biryani Kitchen 83,Bengaluru,Biryani,2698,32802.0,48,37831.0
+RBEN084,Ben Pizza Kitchen 84,Bengaluru,Pizza,3098,26533.0,240,168395.0
+RBEN086,Ben Biryani Kitchen 86,Bengaluru,Biryani,2935,23007.0,169,137088.0
+RBEN087,Ben Desserts Kitchen 87,Bengaluru,Desserts,2970,27707.0,72,20477.0
+RBEN091,Ben South Indian Kitchen 91,Bengaluru,South Indian,3405,39768.0,185,71823.0
+RBEN092,Ben Pizza Kitchen 92,Bengaluru,Pizza,3059,39119.0,216,146533.0
+RBEN098,Ben Desserts Kitchen 98,Bengaluru,Desserts,1557,10763.0,268,91889.0
+RBEN102,Ben Street Food Kitchen 102,Bengaluru,Street Food,3173,29009.0,237,81707.0
+RBEN103,Ben Chinese Kitchen 103,Bengaluru,Chinese,3122,27099.0,140,84552.0
+RBEN105,Ben Chinese Kitchen 105,Bengaluru,Chinese,2993,33282.0,223,149917.0
+RBEN107,Ben Healthy Kitchen 107,Bengaluru,Healthy,2902,23440.0,83,54607.0
+RBEN109,Ben Pizza Kitchen 109,Bengaluru,Pizza,2924,24631.0,120,98477.0
+RBEN112,Ben Street Food Kitchen 112,Bengaluru,Street Food,2847,30666.0,135,35640.0
+RBEN113,Ben Healthy Kitchen 113,Bengaluru,Healthy,1089,9985.0,97,71311.0
+RCHE005,Che Street Food Kitchen 5,Chennai,Street Food,671,6576.0,54,14977.0
+RCHE008,Che Biryani Kitchen 8,Chennai,Biryani,3153,22561.0,51,39508.0
+RCHE010,Che Pizza Kitchen 10,Chennai,Pizza,2795,29823.0,97,66959.0
+RCHE011,Che Pizza Kitchen 11,Chennai,Pizza,3182,38096.0,124,114755.0
+RCHE013,Che Desserts Kitchen 13,Chennai,Desserts,1742,22446.0,113,38524.0
+RCHE015,Che Street Food Kitchen 15,Chennai,Street Food,881,10825.0,36,9204.0
+RCHE017,Che South Indian Kitchen 17,Chennai,South Indian,2798,22935.0,50,18445.0
+RCHE018,Che South Indian Kitchen 18,Chennai,South Indian,2994,27088.0,264,138550.0
+RCHE022,Che Healthy Kitchen 22,Chennai,Healthy,1086,9450.0,86,75336.0
+RCHE025,Che Healthy Kitchen 25,Chennai,Healthy,3091,26338.0,220,150737.0
+RCHE029,Che Biryani Kitchen 29,Chennai,Biryani,1193,9101.0,85,61967.0
+RCHE035,Che Desserts Kitchen 35,Chennai,Desserts,1547,17667.0,53,24083.0
+RCHE036,Che Street Food Kitchen 36,Chennai,Street Food,2894,35361.0,58,21120.0
+RCHE037,Che Pizza Kitchen 37,Chennai,Pizza,2747,24242.0,104,107363.0
+RCHE039,Che Healthy Kitchen 39,Chennai,Healthy,1236,12986.0,34,23049.0
+RCHE041,Che Street Food Kitchen 41,Chennai,Street Food,2978,24161.0,206,51850.0
+RCHE043,Che Biryani Kitchen 43,Chennai,Biryani,2973,32585.0,54,34973.0
+RCHE044,Che Chinese Kitchen 44,Chennai,Chinese,2928,19519.0,234,124999.0
+RCHE045,Che Street Food Kitchen 45,Chennai,Street Food,3126,32850.0,348,93599.0
+RCHE056,Che Pizza Kitchen 56,Chennai,Pizza,1384,12369.0,110,91120.0
+RCHE057,Che South Indian Kitchen 57,Chennai,South Indian,3389,23163.0,176,60834.0
+RCHE061,Che South Indian Kitchen 61,Chennai,South Indian,3050,35610.0,88,41469.0
+RCHE063,Che Biryani Kitchen 63,Chennai,Biryani,2778,33170.0,84,61223.0
+RCHE064,Che Desserts Kitchen 64,Chennai,Desserts,3198,23929.0,144,51487.0
+RCHE072,Che Street Food Kitchen 72,Chennai,Street Food,2897,35797.0,78,22909.0
+RCHE073,Che Pizza Kitchen 73,Chennai,Pizza,3151,35728.0,92,53871.0
+RCHE075,Che Healthy Kitchen 75,Chennai,Healthy,3274,37525.0,182,133978.0
+RCHE078,Che Street Food Kitchen 78,Chennai,Street Food,2801,23620.0,61,21562.0
+RCHE081,Che Biryani Kitchen 81,Chennai,Biryani,3154,21237.0,51,44740.0
+RCHE084,Che North Indian Kitchen 84,Chennai,North Indian,2770,28891.0,87,50234.0
+RCHE086,Che South Indian Kitchen 86,Chennai,South Indian,3297,36083.0,195,93931.0
+RCHE087,Che Street Food Kitchen 87,Chennai,Street Food,1051,11646.0,38,11813.0
+RCHE091,Che Desserts Kitchen 91,Chennai,Desserts,3134,38695.0,264,85380.0
+RCHE093,Che Street Food Kitchen 93,Chennai,Street Food,3345,40784.0,472,165207.0
+RCHE095,Che Pizza Kitchen 95,Chennai,Pizza,3538,27904.0,452,367807.0
+RCHE097,Che North Indian Kitchen 97,Chennai,North Indian,3118,38773.0,128,71624.0
+RCHE098,Che Biryani Kitchen 98,Chennai,Biryani,2874,20309.0,107,80468.0
+RCHE101,Che North Indian Kitchen 101,Chennai,North Indian,3095,39553.0,221,126723.0
+RCHE102,Che North Indian Kitchen 102,Chennai,North Indian,3443,27037.0,238,149214.0
+RCHE108,Che Biryani Kitchen 108,Chennai,Biryani,3044,27588.0,128,81658.0
+RCHE109,Che Pizza Kitchen 109,Chennai,Pizza,2819,22486.0,110,74564.0
+RCHE112,Che Desserts Kitchen 112,Chennai,Desserts,2870,30145.0,122,50409.0
+RCHE115,Che Healthy Kitchen 115,Chennai,Healthy,2923,35396.0,122,75872.0
+RCHE116,Che Pizza Kitchen 116,Chennai,Pizza,3004,21173.0,218,157779.0
+RCHE117,Che Chinese Kitchen 117,Chennai,Chinese,562,6559.0,17,7905.0
+RCHE118,Che Healthy Kitchen 118,Chennai,Healthy,913,7406.0,20,10897.0
+RDEL001,Del North Indian Kitchen 1,Delhi,North Indian,1715,16226.0,37,27357.0
+RDEL004,Del North Indian Kitchen 4,Delhi,North Indian,966,9507.0,61,37471.0
+RDEL008,Del Healthy Kitchen 8,Delhi,Healthy,1504,13737.0,89,53286.0
+RDEL010,Del Biryani Kitchen 10,Delhi,Biryani,1488,13071.0,17,8754.0
+RDEL012,Del North Indian Kitchen 12,Delhi,North Indian,1563,12685.0,122,69758.0
+RDEL013,Del Biryani Kitchen 13,Delhi,Biryani,1423,12514.0,83,65096.0
+RDEL014,Del Healthy Kitchen 14,Delhi,Healthy,1376,11028.0,49,35360.0
+RDEL020,Del Desserts Kitchen 20,Delhi,Desserts,1393,9564.0,38,17872.0
+RDEL021,Del Healthy Kitchen 21,Delhi,Healthy,890,7898.0,23,12752.0
+RDEL031,Del South Indian Kitchen 31,Delhi,South Indian,1515,14161.0,58,27654.0
+RDEL034,Del Desserts Kitchen 34,Delhi,Desserts,1856,18412.0,67,29185.0
+RDEL035,Del Healthy Kitchen 35,Delhi,Healthy,1486,10967.0,66,49629.0
+RDEL036,Del Healthy Kitchen 36,Delhi,Healthy,1385,12196.0,105,77324.0
+RDEL038,Del Street Food Kitchen 38,Delhi,Street Food,1545,10542.0,33,12220.0
+RDEL041,Del Street Food Kitchen 41,Delhi,Street Food,1754,20006.0,137,45534.0
+RDEL044,Del Street Food Kitchen 44,Delhi,Street Food,1468,18623.0,151,42325.0
+RDEL045,Del South Indian Kitchen 45,Delhi,South Indian,1769,16743.0,47,25595.0
+RDEL048,Del Pizza Kitchen 48,Delhi,Pizza,1850,15250.0,312,285586.0
+RDEL049,Del South Indian Kitchen 49,Delhi,South Indian,1841,19192.0,80,33570.0
+RDEL050,Del Street Food Kitchen 50,Delhi,Street Food,1633,16260.0,185,68992.0
+RDEL055,Del Biryani Kitchen 55,Delhi,Biryani,1580,16022.0,99,80961.0
+RDEL057,Del North Indian Kitchen 57,Delhi,North Indian,1642,20267.0,252,193060.0
+RDEL059,Del Healthy Kitchen 59,Delhi,Healthy,1422,14667.0,81,62878.0
+RDEL062,Del Biryani Kitchen 62,Delhi,Biryani,1954,22868.0,156,104730.0
+RDEL065,Del Healthy Kitchen 65,Delhi,Healthy,1716,11831.0,92,73405.0
+RDEL069,Del Healthy Kitchen 69,Delhi,Healthy,1527,15209.0,23,20474.0
+RDEL070,Del Street Food Kitchen 70,Delhi,Street Food,1334,12544.0,99,28704.0
+RDEL074,Del Street Food Kitchen 74,Delhi,Street Food,1526,19515.0,127,35661.0
+RDEL075,Del North Indian Kitchen 75,Delhi,North Indian,1117,11144.0,38,29574.0
+RDEL076,Del North Indian Kitchen 76,Delhi,North Indian,1427,16688.0,65,46998.0
+RDEL081,Del Biryani Kitchen 81,Delhi,Biryani,1793,20716.0,39,27777.0
+RDEL082,Del South Indian Kitchen 82,Delhi,South Indian,1870,19871.0,148,58180.0
+RDEL089,Del Pizza Kitchen 89,Delhi,Pizza,1569,15681.0,204,146629.0
+RDEL090,Del Street Food Kitchen 90,Delhi,Street Food,1624,15983.0,102,35972.0
+RDEL091,Del Biryani Kitchen 91,Delhi,Biryani,1336,14534.0,19,11951.0
+RDEL096,Del Healthy Kitchen 96,Delhi,Healthy,1335,13005.0,63,38402.0
+RDEL102,Del Pizza Kitchen 102,Delhi,Pizza,1626,12638.0,108,90339.0
+RDEL107,Del Healthy Kitchen 107,Delhi,Healthy,1764,18459.0,46,29367.0
+RDEL108,Del Biryani Kitchen 108,Delhi,Biryani,1399,12714.0,54,40926.0
+RDEL109,Del Chinese Kitchen 109,Delhi,Chinese,1845,21304.0,61,42713.0
+RDEL111,Del South Indian Kitchen 111,Delhi,South Indian,1658,18869.0,39,16776.0
+RDEL112,Del Pizza Kitchen 112,Delhi,Pizza,1317,16557.0,35,27664.0
+RDEL113,Del Desserts Kitchen 113,Delhi,Desserts,831,7575.0,72,23711.0
+RDEL115,Del Street Food Kitchen 115,Delhi,Street Food,1625,18511.0,30,9334.0
+RHYD001,Hyd Healthy Kitchen 1,Hyderabad,Healthy,2776,24553.0,104,56967.0
+RHYD002,Hyd North Indian Kitchen 2,Hyderabad,North Indian,3096,35455.0,105,73505.0
+RHYD003,Hyd North Indian Kitchen 3,Hyderabad,North Indian,2981,23073.0,52,32224.0
+RHYD004,Hyd Chinese Kitchen 4,Hyderabad,Chinese,3064,25802.0,291,171421.0
+RHYD006,Hyd Desserts Kitchen 6,Hyderabad,Desserts,3158,21072.0,105,42099.0
+RHYD009,Hyd Biryani Kitchen 9,Hyderabad,Biryani,3164,30031.0,26,20700.0
+RHYD010,Hyd Chinese Kitchen 10,Hyderabad,Chinese,2794,29322.0,86,51136.0
+RHYD013,Hyd Healthy Kitchen 13,Hyderabad,Healthy,3070,24703.0,164,130898.0
+RHYD015,Hyd Street Food Kitchen 15,Hyderabad,Street Food,1828,15733.0,162,49474.0
+RHYD016,Hyd Healthy Kitchen 16,Hyderabad,Healthy,3209,33551.0,269,176117.0
+RHYD017,Hyd Biryani Kitchen 17,Hyderabad,Biryani,3064,28558.0,87,56008.0
+RHYD020,Hyd Street Food Kitchen 20,Hyderabad,Street Food,3149,22648.0,238,66741.0
+RHYD022,Hyd Street Food Kitchen 22,Hyderabad,Street Food,1360,13148.0,70,25900.0
+RHYD024,Hyd Pizza Kitchen 24,Hyderabad,Pizza,3366,35578.0,127,86183.0
+RHYD027,Hyd South Indian Kitchen 27,Hyderabad,South Indian,2762,23693.0,113,60283.0
+RHYD033,Hyd Healthy Kitchen 33,Hyderabad,Healthy,2952,36218.0,123,70206.0
+RHYD039,Hyd Street Food Kitchen 39,Hyderabad,Street Food,2878,28268.0,171,56209.0
+RHYD043,Hyd Desserts Kitchen 43,Hyderabad,Desserts,2970,21578.0,88,36702.0
+RHYD049,Hyd North Indian Kitchen 49,Hyderabad,North Indian,3108,28734.0,105,56392.0
+RHYD052,Hyd Biryani Kitchen 52,Hyderabad,Biryani,612,4059.0,38,31291.0
+RHYD054,Hyd Chinese Kitchen 54,Hyderabad,Chinese,2797,27884.0,186,136072.0
+RHYD055,Hyd Healthy Kitchen 55,Hyderabad,Healthy,1220,9323.0,151,92797.0
+RHYD056,Hyd Chinese Kitchen 56,Hyderabad,Chinese,3328,33148.0,186,112825.0
+RHYD059,Hyd Biryani Kitchen 59,Hyderabad,Biryani,3032,34964.0,204,182814.0
+RHYD067,Hyd Desserts Kitchen 67,Hyderabad,Desserts,812,7371.0,48,16807.0
+RHYD068,Hyd South Indian Kitchen 68,Hyderabad,South Indian,634,6637.0,45,17715.0
+RHYD070,Hyd Biryani Kitchen 70,Hyderabad,Biryani,3069,36322.0,186,127195.0
+RHYD072,Hyd North Indian Kitchen 72,Hyderabad,North Indian,2981,21948.0,212,149234.0
+RHYD075,Hyd Biryani Kitchen 75,Hyderabad,Biryani,2877,19923.0,146,98222.0
+RHYD076,Hyd Desserts Kitchen 76,Hyderabad,Desserts,2886,36444.0,175,73748.0
+RHYD078,Hyd Chinese Kitchen 78,Hyderabad,Chinese,3140,28686.0,219,123050.0
+RHYD079,Hyd Pizza Kitchen 79,Hyderabad,Pizza,3342,39072.0,172,133046.0
+RHYD080,Hyd Biryani Kitchen 80,Hyderabad,Biryani,1228,8577.0,22,16182.0
+RHYD081,Hyd North Indian Kitchen 81,Hyderabad,North Indian,1210,13831.0,54,32169.0
+RHYD082,Hyd Desserts Kitchen 82,Hyderabad,Desserts,3319,34627.0,282,92922.0
+RHYD098,Hyd South Indian Kitchen 98,Hyderabad,South Indian,1647,11075.0,68,22118.0
+RHYD099,Hyd North Indian Kitchen 99,Hyderabad,North Indian,3133,34710.0,140,96196.0
+RHYD100,Hyd Street Food Kitchen 100,Hyderabad,Street Food,3273,31754.0,144,46050.0
+RHYD104,Hyd Pizza Kitchen 104,Hyderabad,Pizza,1768,17764.0,37,29965.0
+RHYD106,Hyd Chinese Kitchen 106,Hyderabad,Chinese,3197,24592.0,277,149802.0
+RHYD109,Hyd Desserts Kitchen 109,Hyderabad,Desserts,1023,11704.0,28,10286.0
+RHYD115,Hyd Chinese Kitchen 115,Hyderabad,Chinese,1057,6866.0,31,19233.0
+RHYD118,Hyd South Indian Kitchen 118,Hyderabad,South Indian,762,9255.0,28,12044.0
+RHYD119,Hyd Chinese Kitchen 119,Hyderabad,Chinese,3320,25858.0,285,199316.0
+RJAI000,Jai Desserts Kitchen 0,Jaipur,Desserts,1555,12382.0,219,84553.0
+RJAI002,Jai Biryani Kitchen 2,Jaipur,Biryani,1374,11689.0,49,32260.0
+RJAI004,Jai Pizza Kitchen 4,Jaipur,Pizza,1480,17310.0,68,49125.0
+RJAI006,Jai Biryani Kitchen 6,Jaipur,Biryani,1695,19382.0,29,24176.0
+RJAI008,Jai Desserts Kitchen 8,Jaipur,Desserts,1233,11337.0,29,9939.0
+RJAI011,Jai Chinese Kitchen 11,Jaipur,Chinese,1372,14714.0,93,58414.0
+RJAI014,Jai Pizza Kitchen 14,Jaipur,Pizza,1632,18202.0,44,38284.0
+RJAI015,Jai Biryani Kitchen 15,Jaipur,Biryani,1701,20587.0,121,90671.0
+RJAI016,Jai Chinese Kitchen 16,Jaipur,Chinese,1278,8585.0,38,20464.0
+RJAI017,Jai Desserts Kitchen 17,Jaipur,Desserts,1714,20836.0,59,25879.0
+RJAI020,Jai Chinese Kitchen 20,Jaipur,Chinese,1298,11414.0,34,20062.0
+RJAI021,Jai Chinese Kitchen 21,Jaipur,Chinese,1875,23640.0,59,38183.0
+RJAI026,Jai North Indian Kitchen 26,Jaipur,North Indian,1485,15327.0,100,52046.0
+RJAI028,Jai Pizza Kitchen 28,Jaipur,Pizza,1290,10266.0,23,15565.0
+RJAI030,Jai Chinese Kitchen 30,Jaipur,Chinese,1722,18447.0,61,35604.0
+RJAI032,Jai Pizza Kitchen 32,Jaipur,Pizza,864,5831.0,44,32531.0
+RJAI035,Jai South Indian Kitchen 35,Jaipur,South Indian,793,6850.0,68,35975.0
+RJAI040,Jai Chinese Kitchen 40,Jaipur,Chinese,1239,8505.0,27,15915.0
+RJAI041,Jai Street Food Kitchen 41,Jaipur,Street Food,1827,14314.0,40,14742.0
+RJAI043,Jai South Indian Kitchen 43,Jaipur,South Indian,1740,11565.0,31,16033.0
+RJAI044,Jai Biryani Kitchen 44,Jaipur,Biryani,1627,17538.0,129,93901.0
+RJAI049,Jai Biryani Kitchen 49,Jaipur,Biryani,1669,15985.0,59,34839.0
+RJAI051,Jai Pizza Kitchen 51,Jaipur,Pizza,1266,13576.0,119,103250.0
+RJAI054,Jai Healthy Kitchen 54,Jaipur,Healthy,1456,10290.0,31,22509.0
+RJAI055,Jai Pizza Kitchen 55,Jaipur,Pizza,1534,12354.0,52,37129.0
+RJAI057,Jai Chinese Kitchen 57,Jaipur,Chinese,1816,17629.0,96,56870.0
+RJAI058,Jai Street Food Kitchen 58,Jaipur,Street Food,660,6043.0,28,9384.0
+RJAI059,Jai Biryani Kitchen 59,Jaipur,Biryani,1908,14373.0,171,92867.0
+RJAI060,Jai Desserts Kitchen 60,Jaipur,Desserts,1706,14721.0,10,3463.0
+RJAI065,Jai South Indian Kitchen 65,Jaipur,South Indian,1655,10996.0,96,44296.0
+RJAI066,Jai Pizza Kitchen 66,Jaipur,Pizza,1293,14611.0,298,274582.0
+RJAI071,Jai South Indian Kitchen 71,Jaipur,South Indian,1328,9346.0,43,22034.0
+RJAI073,Jai Chinese Kitchen 73,Jaipur,Chinese,1673,16506.0,42,19773.0
+RJAI074,Jai Chinese Kitchen 74,Jaipur,Chinese,1533,15528.0,37,23863.0
+RJAI080,Jai Pizza Kitchen 80,Jaipur,Pizza,1623,11753.0,126,107942.0
+RJAI081,Jai Street Food Kitchen 81,Jaipur,Street Food,1849,14954.0,112,38993.0
+RJAI084,Jai Desserts Kitchen 84,Jaipur,Desserts,1608,16397.0,47,22622.0
+RJAI085,Jai Pizza Kitchen 85,Jaipur,Pizza,696,7123.0,72,53283.0
+RJAI086,Jai Chinese Kitchen 86,Jaipur,Chinese,1502,11337.0,46,25111.0
+RJAI087,Jai Healthy Kitchen 87,Jaipur,Healthy,1709,13939.0,123,103889.0
+RJAI088,Jai Chinese Kitchen 88,Jaipur,Chinese,1544,18185.0,69,54337.0
+RJAI089,Jai Desserts Kitchen 89,Jaipur,Desserts,1868,19290.0,138,62952.0
+RJAI091,Jai South Indian Kitchen 91,Jaipur,South Indian,1879,23202.0,171,76131.0
+RJAI093,Jai Healthy Kitchen 93,Jaipur,Healthy,1756,21806.0,57,49022.0
+RJAI095,Jai Chinese Kitchen 95,Jaipur,Chinese,1735,13739.0,206,103231.0
+RJAI097,Jai Pizza Kitchen 97,Jaipur,Pizza,1763,15830.0,75,56431.0
+RJAI098,Jai Healthy Kitchen 98,Jaipur,Healthy,2166,27639.0,393,255994.0
+RJAI102,Jai Desserts Kitchen 102,Jaipur,Desserts,1754,13614.0,127,56604.0
+RJAI103,Jai Biryani Kitchen 103,Jaipur,Biryani,1465,12680.0,144,132801.0
+RJAI106,Jai North Indian Kitchen 106,Jaipur,North Indian,1565,14025.0,143,113787.0
+RJAI109,Jai North Indian Kitchen 109,Jaipur,North Indian,1620,16085.0,44,31165.0
+RJAI112,Jai Pizza Kitchen 112,Jaipur,Pizza,1699,19105.0,39,24903.0
+RJAI116,Jai Healthy Kitchen 116,Jaipur,Healthy,1326,10138.0,45,33601.0
+RKOL000,Kol Chinese Kitchen 0,Kolkata,Chinese,1349,12417.0,83,45939.0
+RKOL003,Kol Chinese Kitchen 3,Kolkata,Chinese,1817,15789.0,81,51312.0
+RKOL004,Kol Desserts Kitchen 4,Kolkata,Desserts,601,4221.0,15,7606.0
+RKOL005,Kol South Indian Kitchen 5,Kolkata,South Indian,1442,18206.0,60,26020.0
+RKOL011,Kol Desserts Kitchen 11,Kolkata,Desserts,1726,20196.0,98,43906.0
+RKOL016,Kol North Indian Kitchen 16,Kolkata,North Indian,875,6039.0,21,10602.0
+RKOL017,Kol Street Food Kitchen 17,Kolkata,Street Food,1583,13101.0,11,3722.0
+RKOL018,Kol North Indian Kitchen 18,Kolkata,North Indian,1374,16809.0,63,34125.0
+RKOL027,Kol Healthy Kitchen 27,Kolkata,Healthy,1804,16764.0,100,60083.0
+RKOL029,Kol South Indian Kitchen 29,Kolkata,South Indian,1498,19229.0,118,53067.0
+RKOL032,Kol Street Food Kitchen 32,Kolkata,Street Food,1595,10668.0,103,31659.0
+RKOL033,Kol Street Food Kitchen 33,Kolkata,Street Food,1762,15059.0,76,20228.0
+RKOL035,Kol Chinese Kitchen 35,Kolkata,Chinese,1421,15947.0,22,8280.0
+RKOL042,Kol Healthy Kitchen 42,Kolkata,Healthy,1305,15894.0,36,19109.0
+RKOL043,Kol South Indian Kitchen 43,Kolkata,South Indian,1506,10008.0,72,33953.0
+RKOL047,Kol Healthy Kitchen 47,Kolkata,Healthy,1826,15528.0,68,39790.0
+RKOL054,Kol Healthy Kitchen 54,Kolkata,Healthy,1497,16502.0,18,13143.0
+RKOL056,Kol Desserts Kitchen 56,Kolkata,Desserts,782,9371.0,61,19285.0
+RKOL057,Kol North Indian Kitchen 57,Kolkata,North Indian,760,5582.0,30,21244.0
+RKOL059,Kol Pizza Kitchen 59,Kolkata,Pizza,1573,17018.0,78,63302.0
+RKOL061,Kol Pizza Kitchen 61,Kolkata,Pizza,1512,14805.0,57,56889.0
+RKOL064,Kol Biryani Kitchen 64,Kolkata,Biryani,1472,10135.0,55,34854.0
+RKOL066,Kol Street Food Kitchen 66,Kolkata,Street Food,1488,16525.0,38,14025.0
+RKOL070,Kol North Indian Kitchen 70,Kolkata,North Indian,1386,9862.0,74,41076.0
+RKOL071,Kol North Indian Kitchen 71,Kolkata,North Indian,1675,20189.0,47,26346.0
+RKOL073,Kol Pizza Kitchen 73,Kolkata,Pizza,1381,15531.0,99,68115.0
+RKOL076,Kol Pizza Kitchen 76,Kolkata,Pizza,727,6152.0,92,64203.0
+RKOL083,Kol Street Food Kitchen 83,Kolkata,Street Food,1515,15812.0,41,12279.0
+RKOL087,Kol Desserts Kitchen 87,Kolkata,Desserts,1434,14327.0,31,12628.0
+RKOL089,Kol Biryani Kitchen 89,Kolkata,Biryani,1081,11247.0,38,31437.0
+RKOL091,Kol Biryani Kitchen 91,Kolkata,Biryani,1507,16875.0,71,49378.0
+RKOL093,Kol Biryani Kitchen 93,Kolkata,Biryani,1637,10811.0,164,115943.0
+RKOL097,Kol Biryani Kitchen 97,Kolkata,Biryani,1517,19039.0,37,34224.0
+RKOL098,Kol North Indian Kitchen 98,Kolkata,North Indian,1387,13201.0,58,38737.0
+RKOL101,Kol Biryani Kitchen 101,Kolkata,Biryani,1462,13379.0,60,47368.0
+RKOL102,Kol North Indian Kitchen 102,Kolkata,North Indian,1857,16309.0,106,68051.0
+RKOL104,Kol Pizza Kitchen 104,Kolkata,Pizza,1611,17289.0,75,70433.0
+RKOL108,Kol Healthy Kitchen 108,Kolkata,Healthy,1681,20719.0,106,61518.0
+RKOL110,Kol Street Food Kitchen 110,Kolkata,Street Food,1779,15517.0,248,82716.0
+RKOL112,Kol Pizza Kitchen 112,Kolkata,Pizza,1686,21511.0,105,97375.0
+RKOL113,Kol Desserts Kitchen 113,Kolkata,Desserts,1422,15519.0,111,51329.0
+RKOL115,Kol North Indian Kitchen 115,Kolkata,North Indian,1845,12941.0,91,55759.0
+RKOL119,Kol Chinese Kitchen 119,Kolkata,Chinese,1730,12983.0,66,38429.0
+RMUM004,Mum Pizza Kitchen 4,Mumbai,Pizza,609,4597.0,20,18258.0
+RMUM008,Mum Desserts Kitchen 8,Mumbai,Desserts,1725,14416.0,29,11613.0
+RMUM011,Mum South Indian Kitchen 11,Mumbai,South Indian,1415,12603.0,38,15034.0
+RMUM014,Mum Pizza Kitchen 14,Mumbai,Pizza,1579,13314.0,119,82837.0
+RMUM016,Mum Desserts Kitchen 16,Mumbai,Desserts,1667,19779.0,101,39598.0
+RMUM019,Mum Street Food Kitchen 19,Mumbai,Street Food,1639,20708.0,43,11411.0
+RMUM020,Mum Desserts Kitchen 20,Mumbai,Desserts,1315,13600.0,64,20811.0
+RMUM023,Mum Desserts Kitchen 23,Mumbai,Desserts,1409,16843.0,29,10574.0
+RMUM025,Mum South Indian Kitchen 25,Mumbai,South Indian,662,6480.0,57,22386.0
+RMUM027,Mum North Indian Kitchen 27,Mumbai,North Indian,975,10662.0,58,41461.0
+RMUM028,Mum North Indian Kitchen 28,Mumbai,North Indian,1497,13205.0,102,72329.0
+RMUM030,Mum Biryani Kitchen 30,Mumbai,Biryani,1293,10775.0,67,46755.0
+RMUM031,Mum Healthy Kitchen 31,Mumbai,Healthy,1671,19125.0,45,22993.0
+RMUM034,Mum Biryani Kitchen 34,Mumbai,Biryani,1749,17538.0,55,49818.0
+RMUM036,Mum North Indian Kitchen 36,Mumbai,North Indian,1646,16688.0,75,43551.0
+RMUM037,Mum South Indian Kitchen 37,Mumbai,South Indian,1503,10703.0,208,95856.0
+RMUM040,Mum Pizza Kitchen 40,Mumbai,Pizza,1252,9769.0,32,17941.0
+RMUM042,Mum Biryani Kitchen 42,Mumbai,Biryani,1613,17185.0,42,37238.0
+RMUM043,Mum Chinese Kitchen 43,Mumbai,Chinese,1562,17771.0,67,38128.0
+RMUM044,Mum North Indian Kitchen 44,Mumbai,North Indian,1675,13519.0,39,24507.0
+RMUM046,Mum Pizza Kitchen 46,Mumbai,Pizza,1299,15109.0,36,20512.0
+RMUM047,Mum North Indian Kitchen 47,Mumbai,North Indian,1376,14390.0,60,35172.0
+RMUM048,Mum North Indian Kitchen 48,Mumbai,North Indian,1524,19267.0,86,59935.0
+RMUM049,Mum South Indian Kitchen 49,Mumbai,South Indian,1665,14019.0,129,48454.0
+RMUM055,Mum North Indian Kitchen 55,Mumbai,North Indian,1377,14022.0,25,15484.0
+RMUM060,Mum Pizza Kitchen 60,Mumbai,Pizza,1511,17540.0,178,123241.0
+RMUM061,Mum Desserts Kitchen 61,Mumbai,Desserts,1631,19627.0,41,16371.0
+RMUM067,Mum Biryani Kitchen 67,Mumbai,Biryani,1666,18745.0,98,84333.0
+RMUM068,Mum Street Food Kitchen 68,Mumbai,Street Food,1827,16676.0,255,82931.0
+RMUM069,Mum Pizza Kitchen 69,Mumbai,Pizza,1668,19162.0,12,9752.0
+RMUM074,Mum Chinese Kitchen 74,Mumbai,Chinese,1350,16414.0,32,14344.0
+RMUM076,Mum Desserts Kitchen 76,Mumbai,Desserts,1358,11836.0,35,17639.0
+RMUM078,Mum Desserts Kitchen 78,Mumbai,Desserts,1701,14801.0,122,57463.0
+RMUM079,Mum Biryani Kitchen 79,Mumbai,Biryani,1792,16773.0,151,107786.0
+RMUM084,Mum Desserts Kitchen 84,Mumbai,Desserts,1879,23689.0,133,47474.0
+RMUM086,Mum Pizza Kitchen 86,Mumbai,Pizza,1884,12433.0,165,111140.0
+RMUM088,Mum Street Food Kitchen 88,Mumbai,Street Food,1337,13424.0,46,11373.0
+RMUM091,Mum Healthy Kitchen 91,Mumbai,Healthy,1620,16241.0,93,76392.0
+RMUM095,Mum Pizza Kitchen 95,Mumbai,Pizza,1618,15187.0,24,20377.0
+RMUM097,Mum Street Food Kitchen 97,Mumbai,Street Food,1313,11140.0,37,9596.0
+RMUM099,Mum North Indian Kitchen 99,Mumbai,North Indian,1291,10189.0,29,26665.0
+RMUM101,Mum North Indian Kitchen 101,Mumbai,North Indian,1953,18329.0,203,134215.0
+RMUM104,Mum Healthy Kitchen 104,Mumbai,Healthy,1317,9272.0,79,46144.0
+RMUM107,Mum Street Food Kitchen 107,Mumbai,Street Food,1411,17580.0,82,31874.0
+RMUM110,Mum Desserts Kitchen 110,Mumbai,Desserts,1567,15647.0,28,10176.0
+RMUM111,Mum Healthy Kitchen 111,Mumbai,Healthy,1588,14745.0,103,79011.0
+RMUM114,Mum Healthy Kitchen 114,Mumbai,Healthy,1572,17837.0,38,20655.0
+RMUM116,Mum Street Food Kitchen 116,Mumbai,Street Food,1603,16171.0,49,14407.0
+RMUM117,Mum South Indian Kitchen 117,Mumbai,South Indian,1658,13318.0,69,22798.0
+RPUN000,Pun Desserts Kitchen 0,Pune,Desserts,2832,28732.0,102,43693.0
+RPUN001,Pun Pizza Kitchen 1,Pune,Pizza,3295,27591.0,377,308765.0
+RPUN002,Pun Healthy Kitchen 2,Pune,Healthy,673,6721.0,104,74881.0
+RPUN003,Pun Biryani Kitchen 3,Pune,Biryani,1137,10088.0,75,55718.0
+RPUN007,Pun Street Food Kitchen 7,Pune,Street Food,3145,36957.0,122,36377.0
+RPUN010,Pun South Indian Kitchen 10,Pune,South Indian,1145,10914.0,66,25159.0
+RPUN019,Pun North Indian Kitchen 19,Pune,North Indian,2669,23714.0,86,55226.0
+RPUN023,Pun Healthy Kitchen 23,Pune,Healthy,2892,31535.0,127,95452.0
+RPUN028,Pun South Indian Kitchen 28,Pune,South Indian,895,7612.0,48,25534.0
+RPUN032,Pun North Indian Kitchen 32,Pune,North Indian,3062,21969.0,112,66474.0
+RPUN033,Pun North Indian Kitchen 33,Pune,North Indian,3355,34563.0,208,110390.0
+RPUN035,Pun Desserts Kitchen 35,Pune,Desserts,3055,36748.0,152,64804.0
+RPUN038,Pun Street Food Kitchen 38,Pune,Street Food,3319,26208.0,149,40162.0
+RPUN041,Pun Pizza Kitchen 41,Pune,Pizza,2834,30256.0,126,88989.0
+RPUN047,Pun Healthy Kitchen 47,Pune,Healthy,2876,26635.0,120,69770.0
+RPUN048,Pun Biryani Kitchen 48,Pune,Biryani,1464,10193.0,74,62811.0
+RPUN051,Pun North Indian Kitchen 51,Pune,North Indian,2694,25834.0,65,36337.0
+RPUN052,Pun South Indian Kitchen 52,Pune,South Indian,2683,27262.0,105,54720.0
+RPUN054,Pun Pizza Kitchen 54,Pune,Pizza,3120,23728.0,127,121444.0
+RPUN055,Pun South Indian Kitchen 55,Pune,South Indian,3084,21378.0,125,65327.0
+RPUN058,Pun Pizza Kitchen 58,Pune,Pizza,2886,34046.0,111,81273.0
+RPUN063,Pun Healthy Kitchen 63,Pune,Healthy,2764,24310.0,82,47095.0
+RPUN065,Pun Street Food Kitchen 65,Pune,Street Food,2866,30729.0,119,30876.0
+RPUN067,Pun Biryani Kitchen 67,Pune,Biryani,2892,27020.0,120,71668.0
+RPUN070,Pun North Indian Kitchen 70,Pune,North Indian,2933,30301.0,83,48140.0
+RPUN072,Pun North Indian Kitchen 72,Pune,North Indian,1919,21317.0,148,107569.0
+RPUN073,Pun Chinese Kitchen 73,Pune,Chinese,3123,31975.0,205,110300.0
+RPUN074,Pun Desserts Kitchen 74,Pune,Desserts,3039,30713.0,66,25292.0
+RPUN075,Pun Biryani Kitchen 75,Pune,Biryani,965,7791.0,28,21164.0
+RPUN079,Pun South Indian Kitchen 79,Pune,South Indian,706,8192.0,51,23815.0
+RPUN081,Pun Street Food Kitchen 81,Pune,Street Food,3248,22882.0,237,86670.0
+RPUN085,Pun North Indian Kitchen 85,Pune,North Indian,3139,32550.0,113,79209.0
+RPUN086,Pun Desserts Kitchen 86,Pune,Desserts,2961,20118.0,133,54415.0
+RPUN091,Pun South Indian Kitchen 91,Pune,South Indian,1268,12036.0,67,28405.0
+RPUN096,Pun Chinese Kitchen 96,Pune,Chinese,2916,26683.0,132,63339.0
+RPUN097,Pun North Indian Kitchen 97,Pune,North Indian,1465,10687.0,91,53097.0
+RPUN100,Pun Healthy Kitchen 100,Pune,Healthy,3261,32949.0,139,107984.0
+RPUN104,Pun Desserts Kitchen 104,Pune,Desserts,2831,27058.0,139,48279.0
+RPUN106,Pun Street Food Kitchen 106,Pune,Street Food,1668,20322.0,66,19833.0
+RPUN111,Pun Chinese Kitchen 111,Pune,Chinese,3101,30062.0,81,48290.0
+RPUN115,Pun Healthy Kitchen 115,Pune,Healthy,3216,23561.0,142,79373.0
